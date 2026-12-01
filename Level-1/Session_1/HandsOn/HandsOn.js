@@ -9,23 +9,23 @@ console.log(" Welcome to Session 1 Practice!\n");
 console.log("--- 1. Variables & Data Types ---\n");
 
 // TODO 1.1: Declare a variable called 'studentName' with YOUR name
-
+let studentName = "Rawan Ahmed";
 
 // TODO 1.2: Declare a constant called 'birthYear' with your birth year
-
+const birthYear = 2005;
 
 // TODO 1.3: Calculate your age and store it in a variable called 'age'
-// const currentYear = 2025;
-
+const currentYear = 2026;
+let age = currentYear - birthYear;
 
 // TODO 1.4: Create a boolean variable 'isStudent' and set it to true
-
+let isStudent = true;
 
 // TODO 1.5: Print all variables and their types
-// console.log("Name:", , "- Type:", );
-// console.log("Birth Year:", , "- Type:",  );
-// console.log("Age:", , "- Type:",  );
-// console.log("Is Student:", , "- Type:",  );
+console.log("Name:", studentName , "- Type:", typeof studentName);
+console.log("Birth Year:", birthYear , "- Type:", typeof birthYear);
+console.log("Age:", age , "- Type:", typeof age);
+console.log("Is Student:", isStudent , "- Type:",  typeof isStudent);
 
 
 // 2. BASIC OPERATORS
@@ -33,56 +33,56 @@ console.log("--- 1. Variables & Data Types ---\n");
 console.log("\n--- 2. Basic Operators ---\n");
 
 // TODO 2.1: Perform basic arithmetic
-// let num1 = 20;
-// let num2 = 5;
+let num1 = 20;
+let num2 = 5;
 
-// let sum = 
-// let difference = 
-// let product = 
-// let quotient = 
-// let remainder = 
+let sum = num1 + num2;
+let difference = num1 - num2;
+let product = num1 * num2;
+let quotient = num1 / num2;
+let remainder = num1 % num2;
 
-// console.log("Sum:", sum);
-// console.log("Difference:", difference);
-// console.log("Product:", product);
-// console.log("Quotient:", quotient);
-// console.log("Remainder:", remainder);
+console.log("Sum:", sum);
+console.log("Difference:", difference);
+console.log("Product:", product);
+console.log("Quotient:", quotient);
+console.log("Remainder:", remainder);
 
 
 // CHALLENGE 2.1: Calculate the area of a circle (πr²)
-// let radius = 7;
-// const PI = 3.14159;
-// let area = 
-// console.log("Circle area:", area);
+let radius = 7;
+const PI = 3.14159;
+let area = PI * (radius * radius);
+console.log("Circle area:", area);
 
 // 3. IF/ELSE STATEMENTS
 
 console.log("\n--- 3. If/Else Statements ---\n");
 
 // TODO 3.1: Check if a number is positive, negative, or zero
-// let number = -5;
-// if () {
-//   console.log("Positive");
-// } else if () {
-//   console.log("Negative");
-// } else {
-//   console.log("Zero");
-// }
+let number = -5;
+if (number > 0) {
+  console.log("Positive");
+} else if (number < 0) {
+  console.log("Negative");
+} else {
+  console.log("Zero");
+}
 
 // CHALLENGE 3.1: Grade classification system
 // A: 90+, B: 80-89, C: 70-79, D: 60-69, F: <60
-// let examScore = 85;
-// if () {
-//   
-// } else if () {
-//   
-// } else if () {
-//   
-// } else if () {
-//   
-// } else {
-//   
-// }
+let examScore = 85;
+if (examScore >= 90) {
+  console.log("Grade: A");
+} else if (examScore >= 80) {
+  console.log("Grade: B");
+} else if (examScore >= 70) {
+  console.log("Grade: C");
+} else if (examScore >= 60) {
+  console.log("Grade: D");
+} else {
+  console.log("Grade: F");
+}
 
 
 // 4. TYPE CONVERSION & COERCION
@@ -90,23 +90,23 @@ console.log("\n--- 3. If/Else Statements ---\n");
 console.log("\n--- 4. Type Conversion & Coercion ---\n");
 
 // TODO 4.1: Convert strings to numbers
-// let strNum1 = "25";
-// let strNum2 = "10";
-// let convertedSum = 
-// console.log("Converted sum:", convertedSum);
+let strNum1 = "25";
+let strNum2 = "10";
+let convertedSum = Number(strNum1) + Number(strNum2);
+console.log("Converted sum:", convertedSum);
 
 // TODO 4.2: See type coercion in action
-// console.log("5" + 5);     // What happens? // Your Answer = 
-// console.log("10" - 5);    // What happens? // Your Answer = 
-// console.log("10" * "2");  // What happens? // Your Answer = 
+console.log("5" + 5);     // What happens? // Your Answer = 55  //string
+console.log("10" - 5);    // What happens? // Your Answer = 5   //number
+console.log("10" * "2");  // What happens? // Your Answer = 20  //number
 
 // CHALLENGE 4.1: Fix this calculation bug
-// let userInput1 = "100";
-// let userInput2 = "50";
-// let total = userInput1 + userInput2; // This gives "10050" instead of 150
-//Fix it:
-// let correctTotal = 
-// console.log("Correct total:", correctTotal);
+let userInput1 = "100";
+let userInput2 = "50";
+let total = userInput1 + userInput2; // This gives "10050" instead of 150
+// Fix it:
+let correctTotal = Number(userInput1) + Number(userInput2);
+console.log("Correct total:", correctTotal);
 
 
 // 5. BOOLEAN LOGIC & OPERATORS
@@ -114,10 +114,10 @@ console.log("\n--- 4. Type Conversion & Coercion ---\n");
 console.log("\n--- 5. Boolean Logic & Operators ---\n");
 
 // TODO 5.1: Compare with == vs ===
-// console.log(10 == "10");   // What's the output?
-// console.log(10 === "10");  // What's the output?
-// console.log(10 != "10");   // What's the output?
-// console.log(10 !== "10");  // What's the output?
+console.log(10 == "10");   // What's the output? true
+console.log(10 === "10");  // What's the output? false
+console.log(10 != "10");   // What's the output? false
+console.log(10 !== "10");  // What's the output? true
 
 
 // 6. STRINGS & STRING METHODS
@@ -125,47 +125,47 @@ console.log("\n--- 5. Boolean Logic & Operators ---\n");
 console.log("\n--- 6. Strings & String Methods ---\n");
 
 // TODO 6.1: Basic string methods
-// let message = "  Hello Backend World!  ";
-// console.log("Original:", );
-// console.log("Uppercase:", );
-// console.log("Lowercase:", );
-// console.log("Trimmed:", );
-// console.log("Character at index 2:", );
+let message = "  Hello Backend World!  ";
+console.log("Original:", message);
+console.log("Uppercase:", message.toUpperCase());
+console.log("Lowercase:", message.toLowerCase());
+console.log("Trimmed:", message.trim());
+console.log("Character at index 2:", message.charAt(2));
 
 // TODO 6.2: String searching
-// let text = "JavaScript is awesome, JavaScript is fun!";
-// console.log("Includes 'awesome':",);
-// console.log("Index of 'JavaScript':", );
-// console.log("Last index of 'JavaScript':", );
+let text = "JavaScript is awesome, JavaScript is fun!";
+console.log("Includes 'awesome':",text.includes("awesome"));
+console.log("Index of 'JavaScript':", text.indexOf("JavaScript"));
+console.log("Last index of 'JavaScript':", text.lastIndexOf("JavaScript"));
 
 // TODO 6.3: String extraction
-// let fullName = "John Doe Smith";
-// let firstName = ;
-// let lastName = ;
-// console.log("First name:", firstName);
-// console.log("Last name:", lastName);
+let fullName = "John Doe Smith";
+let firstName = fullName.split(" ")[0];
+let lastName = fullName.split(" ")[fullName.split(" ").length - 1];
+console.log("First name:", firstName);
+console.log("Last name:", lastName);
 
 // TODO 6.4: String replacement
-// let sentence = "I love Python. Python is great!";
-// let newSentence = ;
-// console.log("New sentence:", newSentence);
+let sentence = "I love Python. Python is great!";
+let newSentence = sentence.replace("Python", "JavaScript");
+console.log("New sentence:", newSentence);
 
 // CHALLENGE 6.1: Extract file extension (like in the session)
-// let filename = "document.pdf";
+let filename = "document.pdf";
 // Method 1: Using slice
-// let extension1 = 
+let extension1 = filename.slice(filename.lastIndexOf(".") + 1);
+console.log("Extension:", extension1);
 
 // Method 2: Using split (more generic)
-// let parts = ;
-// let extension2 = ;
-
-// console.log("Extension:", extension2);
+let parts = filename.split(".");
+let extension2 = parts[parts.length - 1];;
+console.log("Extension:", extension2);
 
 // CHALLENGE 6.2: Create a username from email
-// let email = "john.doe@example.com";
+let email = "john.doe@example.com";
 // Extract everything before @ and convert to lowercase
-// let username = 
-// console.log("Username:", username);
+let username = email.split("@")[0].toLowerCase();
+console.log("Username:", username);
 
 
 // 7. TEMPLATE LITERALS
@@ -173,65 +173,78 @@ console.log("\n--- 6. Strings & String Methods ---\n");
 console.log("\n--- 7. Template Literals ---\n");
 
 // TODO 7.1: Use template literals
-// let personName = "Alice";
-// let personAge = 25;
-// let personCity = "Cairo";
+let personName = "Alice";
+let personAge = 25;
+let personCity = "Cairo";
 
 // Old way:
-// console.log("Name: " + personName + ", Age: " + personAge + ", City: " + personCity);
+console.log("Name: " + personName + ", Age: " + personAge + ", City: " + personCity);
 
 // New way with template literals:
-// let info = ;
-// console.log(info);
+let info = `Name: ${personName}, Age: ${personAge}, City: ${personCity}`;
+console.log(info);
 
 
 // CHALLENGE 7.1: Create a formatted receipt
-// let itemName = "Laptop";
-// let price = 15000;
-// let quantity = 2;
-// let total = price * quantity;
+let itemName = "Laptop";
+let price = 15000;
+let quantity = 2;
+let total2 = price * quantity;
 
-// let receipt = 
-// console.log(receipt);
+let receipt = `Receipt: ${total2}`;
+console.log(receipt);
 
+/*
+let receipt = `
+----- Receipt -----
+Item: ${itemName}
+Price: ${price}
+Quantity: ${quantity}
+Total: ${total2}
+`;
+
+console.log(receipt);
+*/
 
 // 8. FUNCTIONS
 
 console.log("\n--- 8. Functions ---\n");
 
 // TODO 8.1: Create a greeting function
-// function greet(name) {
-//  
-// }
-// console.log(greet("Ahmed"));
+function greet(name) {
+ return `Hello, ${name}!`;
+}
+console.log(greet("Ahmed"));
 
 // TODO 8.2: Create a function that adds two numbers
-// function add(a, b) {
-//   
-// }
-// console.log("5 + 3 =", add(5, 3));
+function add(a, b) {
+  return a+b;
+}
+console.log("5 + 3 =", add(5, 3));
 
 // TODO 8.3: Create an arrow function for multiplication
-// const multiply = ;
-// console.log("4 * 7 =", multiply(4, 7));
+const multiply = (a,b)=>a*b;
+console.log("4 * 7 =", multiply(4, 7));
 
 // TODO 8.4: Arrow function with implicit return
-// const square = ;
-// console.log("Square of 6:", square(6));
+const square = (a) => a * a;
+console.log("Area of Square of 6:", square(6));
 
 // CHALLENGE 8.1: Create a function to calculate BMI
 // BMI = weight(kg) / (height(m))²
-// function calculateBMI(weight, height) {
-//   
-// }
-// console.log("BMI:", calculateBMI(70, 1.75));
+function calculateBMI(weight, height) {
+  return weight / (height * height);
+}
+console.log("BMI:", calculateBMI(70, 1.75));
 
 // CHALLENGE 8.2: Convert function to arrow function
 // function isEven(num) {
 //   return num % 2 === 0;
 // }
 // Convert this to arrow function:
-// const isEvenArrow = 
+const isEvenArrow = (num) => num % 2 === 0;
+console.log("Is 10 even?", isEvenArrow(10));
+console.log("Is 7 even?", isEvenArrow(7));
 
 
 // 9. ARRAYS
@@ -239,27 +252,32 @@ console.log("\n--- 8. Functions ---\n");
 console.log("\n--- 9. Arrays ---\n");
 
 // TODO 9.1: Create and manipulate arrays
-// let fruits = ["Apple", "Banana", "Orange"];
-// console.log("Fruits:", );
-// console.log("First fruit:", );
-// console.log("Last fruit:",);
-// console.log("Number of fruits:", );
+let fruits = ["Apple", "Banana", "Orange"];
+console.log("Fruits:", fruits);
+console.log("First fruit:", fruits[0]);
+console.log("Last fruit:",fruits[fruits.length - 1]);
+console.log("Number of fruits:", fruits.length);
 
 // TODO 9.2: Modify arrays
-// fruits.push("Mango");        // Add to end
-// fruits.unshift("Strawberry"); // Add to beginning
-// console.log("After adding:", fruits);
+fruits.push("Mango");        // Add to end
+fruits.unshift("Strawberry"); // Add to beginning
+console.log("After adding:", fruits);
 
 // TODO 9.3: Remove from arrays
-// fruits.pop();    // Remove from end
-// fruits.shift();  // Remove from beginning
-// console.log("After removing:", fruits);
+fruits.pop();    // Remove from end
+fruits.shift();  // Remove from beginning
+console.log("After removing:", fruits);
 
 // CHALLENGE 9.1: Find and display even numbers from an array
-// let numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
-// let evenNumbers = [];
+let numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+let evenNumbers = [];
 // Loop through and push even numbers to evenNumbers array
-// console.log("Even numbers:", evenNumbers);
+for(let i =0;i<numbers.length;i++){
+  if(numbers[i]%2===0){
+    evenNumbers.push(numbers[i]);
+  }
+}
+console.log("Even numbers:", evenNumbers);
 
 
 // 10. OBJECTS
@@ -267,28 +285,38 @@ console.log("\n--- 9. Arrays ---\n");
 console.log("\n--- 10. Objects ---\n");
 
 // TODO 10.1: Create an object (name, age, major, gpa)
-// let student = {
-//   
-// };
+let student = {
+  name: "Rawan Ahmed",
+   age: 21,
+   major: "Computer Science",
+   gpa: 3.5
+};
 
-// console.log("Student:", );
-// console.log("Name:", );
-// console.log("GPA:", );
+console.log("Student:", student);
+console.log("Name:", student.name);
+console.log("GPA:", student.gpa);
 
 // TODO 10.2: Modify object properties
-//
-// console.log("Updated student:", student);
+student.name = "Reham Ahmed";
+// student.age = 22;
+student.major = "Vet Doctor";
+// student.gpa = 3.8;
+console.log("Updated student:", student);
 
 // CHALLENGE 10.1: Create a book object with title, author, pages, isRead
 // Add a method that returns a summary string
-// let book = {
-//   title: "Clean Code",
-//   author: "Robert Martin",
-//   pages: 464,
-//   isRead: true,
-//
-// };
-// console.log(book.getSummary());
+let book = {
+  title: "Clean Code",
+  author: "Robert Martin",
+  pages: 464,
+  isRead: true,
+
+  getSummary: function() {
+    return `${this.title} by ${this.author}, ${this.pages} pages`;
+  }
+  
+};
+console.log(book.getSummary());
 
 
 // 11. LOOPS
@@ -296,25 +324,31 @@ console.log("\n--- 10. Objects ---\n");
 console.log("\n--- 11. Loops ---\n");
 
 // TODO 11.1: For loop - count from 1 to 5
-// for (let i = 1; i <= 5; i++) {
-//   
-// }
+for (let i = 1; i <= 5; i++) {
+  console.log(i);
+}
 
 // TODO 11.2: Loop through an array
-// let colors = ["Red", "Green", "Blue", "Yellow"];
-// 
+let colors = ["Red", "Green", "Blue", "Yellow"];
+for (let i = 0; i < colors.length; i++) {
+   console.log(colors[i]);
+}
 
 // TODO 11.3: While loop - count down from 5
-// let countdown = 5;
-// while (countdown > 0) {
-//   
-// }
-// console.log("Blast off! 🚀");
+let countdown = 5;
+while (countdown > 0) {
+   console.log(countdown);
+   countdown--;
+}
+console.log("Blast off! 🚀");
 
 // CHALLENGE 11.1: Sum all numbers from 1 to 100
-// let sum = 0;
+let sum2 = 0;
 // Your code here
-// console.log("Sum of 1 to 100:", sum);
+for (let i = 1; i <= 100; i++) {
+   sum2 += i;
+}
+console.log("Sum of 1 to 100:", sum2);
 
 // CHALLENGE 11.2: FizzBuzz!
 // Print numbers 1-20, but:
@@ -323,7 +357,14 @@ console.log("\n--- 11. Loops ---\n");
 // - If divisible by both, print "FizzBuzz"
 
 //   // Your code here
-
+for (let i = 1; i <= 20; i++) {
+   if (i % 3 === 0 && i % 5 === 0)
+      console.log("FizzBuzz");
+   else if (i % 3 === 0 )
+      console.log("Fizz");
+   else if (i % 5 === 0)
+      console.log("Buzz");
+}
 
 
 // 🎯 FINAL MEGA CHALLENGE
